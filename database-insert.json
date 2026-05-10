@@ -1,0 +1,242 @@
+{
+  "timetables": [
+    {
+      "branch": "Computer Science and Engineering",
+      "semester": 1,
+      "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "CS101 - Introduction to Programming", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+    },
+    {
+      "branch": "Computer Science and Engineering",
+      "semester": 2,
+      "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "CS102 - Data Structures", "CS103 - Digital Logic Design", "ME101 - Engineering Mechanics"]
+    },
+    {
+      "branch": "Computer Science and Engineering",
+      "semester": 3,
+      "courses": ["CS201 - Algorithms", "CS202 - Database Systems", "CS203 - Theory of Computation", "MA201 - Discrete Mathematics", "CS204 - Computer Architecture"]
+    },
+    {
+      "branch": "Computer Science and Engineering",
+      "semester": 4,
+      "courses": ["CS301 - Operating Systems", "CS302 - Software Engineering", "CS303 - Computer Networks", "CS304 - Web Technologies", "MA301 - Numerical Methods"]
+    },
+    {
+      "branch": "Electrical Engineering",
+      "semester": 1,
+      "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "EE101 - Basic Electrical Engineering", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+    },
+    {
+      "branch": "Electrical Engineering",
+      "semester": 2,
+      "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "EE102 - Circuit Analysis", "PH102 - Physics II", "ME101 - Engineering Mechanics"]
+    },
+    {
+      "branch": "Electrical Engineering",
+      "semester": 3,
+      "courses": ["EE201 - Electromagnetic Theory", "EE202 - Signals and Systems", "EE203 - Digital Electronics", "EE204 - Power Systems I", "MA201 - Linear Algebra"]
+    },
+    {
+      "branch": "Electrical Engineering",
+      "semester": 4,
+      "courses": ["EE301 - Control Systems", "EE302 - Electrical Machines", "EE303 - Power Electronics", "EE304 - Microprocessors and Microcontrollers", "CS101 - Programming"]
+    },
+    {
+      "branch": "Mechanical Engineering",
+      "semester": 1,
+      "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "ME101 - Engineering Mechanics", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+    },
+    {
+      "branch": "Mechanical Engineering",
+      "semester": 2,
+      "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "ME102 - Thermodynamics I", "PH102 - Physics II", "ME103 - Workshop Practice"]
+    },
+    {
+      "branch": "Mechanical Engineering",
+      "semester": 3,
+      "courses": ["ME201 - Fluid Mechanics", "ME202 - Manufacturing Processes", "ME203 - Thermodynamics II", "ME204 - Machine Design I", "MA201 - Numerical Methods"]
+    },
+    {
+      "branch": "Mechanical Engineering",
+      "semester": 4,
+      "courses": ["ME301 - Heat Transfer", "ME302 - Machine Design II", "ME303 - Control Systems", "ME304 - Industrial Engineering", "CS101 - Programming Basics"]
+    },
+    {
+      "branch": "Civil Engineering",
+      "semester": 1,
+      "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "CE101 - Surveying Basics", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+    },
+    {
+      "branch": "Civil Engineering",
+      "semester": 2,
+      "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "CE102 - Engineering Geology", "PH102 - Physics II", "CE103 - Construction Materials"]
+    },
+    {
+      "branch": "Civil Engineering",
+      "semester": 3,
+      "courses": ["CE201 - Structural Analysis I", "CE202 - Fluid Mechanics", "CE203 - Geotechnical Engineering I", "CE204 - Surveying II", "MA201 - Numerical Methods"]
+    },
+    {
+      "branch": "Civil Engineering",
+      "semester": 4,
+      "courses": ["CE301 - Design of Concrete Structures", "CE302 - Environmental Engineering", "CE303 - Transportation Engineering", "CE304 - Hydrology", "CS101 - Basics of Computing"]
+    },
+    {
+      "branch": "Engineering Physics",
+      "semester": 1,
+      "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "CS101 - Introduction to Programming", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+    },
+    {
+      "branch": "Engineering Physics",
+      "semester": 2,
+      "courses": ["MA102 - Mathematics II", "PH102 - Physics II", "CH101 - Chemistry", "EE101 - Basic Electrical Engineering", "PH103 - Physics Lab I"]
+    },
+    {
+      "branch": "Engineering Physics",
+      "semester": 3,
+      "courses": ["PH201 - Quantum Mechanics", "PH202 - Solid State Physics", "PH203 - Electromagnetic Theory", "MA201 - Complex Analysis", "PH204 - Advanced Physics Lab"]
+    },
+    {
+      "branch": "Engineering Physics",
+      "semester": 4,
+      "courses": ["PH301 - Nuclear Physics", "PH302 - Optics and Lasers", "PH303 - Materials Science", "EE201 - Digital Electronics", "CS201 - Data Structures"]
+    },
+    {
+      "branch": "Mathematics and Computing",
+      "semester": 1,
+      "courses": ["MA101 - Calculus", "MA102 - Linear Algebra", "CS101 - Programming Fundamentals", "ENG101 - English Communication", "PH101 - Physics I"]
+    },
+    {
+      "branch": "Mathematics and Computing",
+      "semester": 2,
+      "courses": ["MA201 - Real Analysis", "MA202 - Discrete Mathematics", "CS102 - Data Structures", "MA203 - Ordinary Differential Equations", "PH102 - Physics II"]
+    },
+    {
+      "branch": "Mathematics and Computing",
+      "semester": 3,
+      "courses": ["MA301 - Complex Analysis", "CS201 - Algorithms", "MA302 - Abstract Algebra", "CS202 - Database Systems", "MA303 - Probability Theory"]
+    },
+    {
+      "branch": "Mathematics and Computing",
+      "semester": 4,
+      "courses": ["MA401 - Functional Analysis", "CS301 - Theory of Computation", "MA402 - Numerical Methods", "CS302 - Software Engineering", "MA403 - Combinatorics"]
+    }
+  ],
+  "courses": [
+    { "name": "Mathematics I", "code": "MA101", "branch": "All", "semester": 1, "credits": 4 },
+    { "name": "Physics I", "code": "PH101", "branch": "All", "semester": 1, "credits": 4 },
+    { "name": "English Communication", "code": "ENG101", "branch": "All", "semester": 1, "credits": 3 },
+    { "name": "Engineering Graphics", "code": "EG101", "branch": "All", "semester": 1, "credits": 3 },
+    { "name": "Mathematics II", "code": "MA102", "branch": "All", "semester": 2, "credits": 4 },
+    { "name": "Physics II", "code": "PH102", "branch": "All", "semester": 2, "credits": 4 },
+    { "name": "Chemistry", "code": "CH101", "branch": "All", "semester": 2, "credits": 3 },
+    { "name": "Engineering Mechanics", "code": "ME101", "branch": "All", "semester": 2, "credits": 3 },
+    { "name": "Introduction to Programming", "code": "CS101", "branch": "CSE", "semester": 1, "credits": 4 },
+    { "name": "Data Structures", "code": "CS102", "branch": "CSE", "semester": 2, "credits": 4 },
+    { "name": "Digital Logic Design", "code": "CS103", "branch": "CSE", "semester": 2, "credits": 3 },
+    { "name": "Algorithms", "code": "CS201", "branch": "CSE", "semester": 3, "credits": 4 },
+    { "name": "Database Systems", "code": "CS202", "branch": "CSE", "semester": 3, "credits": 4 },
+    { "name": "Theory of Computation", "code": "CS203", "branch": "CSE", "semester": 3, "credits": 3 },
+    { "name": "Computer Architecture", "code": "CS204", "branch": "CSE", "semester": 3, "credits": 3 },
+    { "name": "Operating Systems", "code": "CS301", "branch": "CSE", "semester": 4, "credits": 4 },
+    { "name": "Software Engineering", "code": "CS302", "branch": "CSE", "semester": 4, "credits": 3 },
+    { "name": "Computer Networks", "code": "CS303", "branch": "CSE", "semester": 4, "credits": 4 },
+    { "name": "Web Technologies", "code": "CS304", "branch": "CSE", "semester": 4, "credits": 3 },
+    { "name": "Basic Electrical Engineering", "code": "EE101", "branch": "EE", "semester": 1, "credits": 4 },
+    { "name": "Circuit Analysis", "code": "EE102", "branch": "EE", "semester": 2, "credits": 4 },
+    { "name": "Electromagnetic Theory", "code": "EE201", "branch": "EE", "semester": 3, "credits": 4 },
+    { "name": "Signals and Systems", "code": "EE202", "branch": "EE", "semester": 3, "credits": 4 },
+    { "name": "Digital Electronics", "code": "EE203", "branch": "EE", "semester": 3, "credits": 3 },
+    { "name": "Power Systems I", "code": "EE204", "branch": "EE", "semester": 3, "credits": 3 },
+    { "name": "Control Systems", "code": "EE301", "branch": "EE", "semester": 4, "credits": 4 },
+    { "name": "Electrical Machines", "code": "EE302", "branch": "EE", "semester": 4, "credits": 4 },
+    { "name": "Power Electronics", "code": "EE303", "branch": "EE", "semester": 4, "credits": 3 },
+    { "name": "Thermodynamics I", "code": "ME102", "branch": "ME", "semester": 2, "credits": 4 },
+    { "name": "Workshop Practice", "code": "ME103", "branch": "ME", "semester": 2, "credits": 2 },
+    { "name": "Fluid Mechanics", "code": "ME201", "branch": "ME", "semester": 3, "credits": 4 },
+    { "name": "Manufacturing Processes", "code": "ME202", "branch": "ME", "semester": 3, "credits": 4 },
+    { "name": "Thermodynamics II", "code": "ME203", "branch": "ME", "semester": 3, "credits": 3 },
+    { "name": "Machine Design I", "code": "ME204", "branch": "ME", "semester": 3, "credits": 3 },
+    { "name": "Heat Transfer", "code": "ME301", "branch": "ME", "semester": 4, "credits": 4 },
+    { "name": "Machine Design II", "code": "ME302", "branch": "ME", "semester": 4, "credits": 3 },
+    { "name": "Industrial Engineering", "code": "ME304", "branch": "ME", "semester": 4, "credits": 3 },
+    { "name": "Surveying Basics", "code": "CE101", "branch": "CE", "semester": 1, "credits": 3 },
+    { "name": "Engineering Geology", "code": "CE102", "branch": "CE", "semester": 2, "credits": 3 },
+    { "name": "Construction Materials", "code": "CE103", "branch": "CE", "semester": 2, "credits": 3 },
+    { "name": "Structural Analysis I", "code": "CE201", "branch": "CE", "semester": 3, "credits": 4 },
+    { "name": "Geotechnical Engineering I", "code": "CE203", "branch": "CE", "semester": 3, "credits": 4 },
+    { "name": "Surveying II", "code": "CE204", "branch": "CE", "semester": 3, "credits": 3 },
+    { "name": "Design of Concrete Structures", "code": "CE301", "branch": "CE", "semester": 4, "credits": 4 },
+    { "name": "Environmental Engineering", "code": "CE302", "branch": "CE", "semester": 4, "credits": 3 },
+    { "name": "Transportation Engineering", "code": "CE303", "branch": "CE", "semester": 4, "credits": 3 },
+    { "name": "Hydrology", "code": "CE304", "branch": "CE", "semester": 4, "credits": 2 },
+    { "name": "Calculus", "code": "MA101", "branch": "Math & Computing", "semester": 1, "credits": 4 },
+    { "name": "Linear Algebra", "code": "MA102", "branch": "Math & Computing", "semester": 1, "credits": 4 },
+    { "name": "Real Analysis", "code": "MA201", "branch": "Math & Computing", "semester": 2, "credits": 4 },
+    { "name": "Discrete Mathematics", "code": "MA202", "branch": "Math & Computing", "semester": 2, "credits": 3 },
+    { "name": "Complex Analysis", "code": "MA301", "branch": "Math & Computing", "semester": 3, "credits": 4 },
+    { "name": "Abstract Algebra", "code": "MA302", "branch": "Math & Computing", "semester": 3, "credits": 4 },
+    { "name": "Functional Analysis", "code": "MA401", "branch": "Math & Computing", "semester": 4, "credits": 4 },
+    { "name": "Combinatorics", "code": "MA403", "branch": "Math & Computing", "semester": 4, "credits": 3 }
+  ],
+  "projects": [
+    {
+      "title": "Campus Navigation and Services Portal",
+      "description": "An integrated web and mobile application for students to navigate the IIT Mandi campus, locate academic blocks, find services, and access real-time event information.",
+      "teamMembers": ["Aarav Sharma", "Ananya Verma", "Kunal Gupta", "Riya Singh"]
+    },
+    {
+      "title": "Smart Attendance and Engagement System",
+      "description": "A QR-code based attendance platform with blockchain verification, faculty dashboards, and automated engagement tracking for accountability and insights.",
+      "teamMembers": ["Mohit Rana", "Sakshi Mehta", "Nikhil Chauhan"]
+    },
+    {
+      "title": "Campus Energy Monitoring Dashboard",
+      "description": "Real-time IoT-based energy consumption monitoring across residential, academic, and administrative buildings with predictive analytics and optimization recommendations.",
+      "teamMembers": ["Ishaan Kapoor", "Neha Joshi", "Pooja Thakur"]
+    },
+    {
+      "title": "Student Research and Publication Portal",
+      "description": "A structured repository for UG and PG research projects, publications, and faculty collaboration links with version control and citation management.",
+      "teamMembers": ["Arjun Verma", "Disha Patel", "Vikram Singh"]
+    },
+    {
+      "title": "Inter-hostel Event Management System",
+      "description": "A comprehensive platform for scheduling, registering, and managing cultural, technical, and sports events with live scoring, announcements, and feedback collection.",
+      "teamMembers": ["Aisha Khan", "Rohan Mehta", "Shreya Nair"]
+    },
+    {
+      "title": "Mental Wellness and Support Hub",
+      "description": "A peer-support and professional counseling resource platform with emergency hotlines, wellness tips, and confidential mentorship matching.",
+      "teamMembers": ["Sameer Gupta", "Priya Sharma", "Vivek Kumar"]
+    },
+    {
+      "title": "AI-Powered Course Recommendation Engine",
+      "description": "Machine learning system that recommends electives and specializations based on academic performance, interests, and career goals.",
+      "teamMembers": ["Rajeev Singh", "Anmol Kaur", "Siddharth Nair"]
+    },
+    {
+      "title": "Placement Preparation and Alumni Connect",
+      "description": "An interactive platform linking current UGs with alumni mentors, past placement trends, interview resources, and company engagement.",
+      "teamMembers": ["Jaya Reddy", "Karan Malhotra", "Sneha Gupta"]
+    }
+  ],
+  "achievements": [
+    { "category": "Inter IIT Sports", "achievement": "Silver medal in Football tournament", "year": 2024 },
+    { "category": "Inter IIT Sports", "achievement": "Bronze medal in Volleyball championship", "year": 2024 },
+    { "category": "Inter IIT Sports", "achievement": "Gold in Badminton doubles", "year": 2024 },
+    { "category": "Inter IIT Cultural", "achievement": "Top 3 in Drama competition", "year": 2024 },
+    { "category": "Inter IIT Cultural", "achievement": "Finalist in Dance showdown", "year": 2024 },
+    { "category": "Inter IIT Cultural", "achievement": "Winner in Photography exhibition", "year": 2024 },
+    { "category": "Inter IIT Tech Meet", "achievement": "Winner of Smart India Challenge", "year": 2024 },
+    { "category": "Inter IIT Tech Meet", "achievement": "Runner-up in Robotics Challenge", "year": 2024 },
+    { "category": "Inter IIT Tech Meet", "achievement": "Top 5 in AI/ML hackathon", "year": 2024 },
+    { "category": "National Competition", "achievement": "Finalist in IOSD National Design Competition", "year": 2024 },
+    { "category": "Research", "achievement": "Published 3 papers in IEEE conferences", "year": 2024 },
+    { "category": "Entrepreneurship", "achievement": "Won Pre-incubation grant for startup", "year": 2024 },
+    { "category": "Inter IIT Sports", "achievement": "Silver in Badminton team event", "year": 2025 },
+    { "category": "Inter IIT Sports", "achievement": "Bronze in Cricket tournament", "year": 2025 },
+    { "category": "Inter IIT Cultural", "achievement": "Top performer in Dance championship", "year": 2025 },
+    { "category": "Inter IIT Tech Meet", "achievement": "Runner-up in Autonomous Systems Challenge", "year": 2025 },
+    { "category": "Inter IIT Tech Meet", "achievement": "Top 3 in IoT Innovation", "year": 2025 }
+  ]
+}

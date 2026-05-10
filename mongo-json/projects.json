@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Campus Navigation and Services Portal",
+    "description": "An integrated web and mobile application for students to navigate the IIT Mandi campus, locate academic blocks, find services, and access real-time event information.",
+    "teamMembers": ["Aarav Sharma", "Ananya Verma", "Kunal Gupta", "Riya Singh"]
+  },
+  {
+    "title": "Smart Attendance and Engagement System",
+    "description": "A QR-code based attendance platform with blockchain verification, faculty dashboards, and automated engagement tracking for accountability and insights.",
+    "teamMembers": ["Mohit Rana", "Sakshi Mehta", "Nikhil Chauhan"]
+  },
+  {
+    "title": "Campus Energy Monitoring Dashboard",
+    "description": "Real-time IoT-based energy consumption monitoring across residential, academic, and administrative buildings with predictive analytics and optimization recommendations.",
+    "teamMembers": ["Ishaan Kapoor", "Neha Joshi", "Pooja Thakur"]
+  },
+  {
+    "title": "Student Research and Publication Portal",
+    "description": "A structured repository for UG and PG research projects, publications, and faculty collaboration links with version control and citation management.",
+    "teamMembers": ["Arjun Verma", "Disha Patel", "Vikram Singh"]
+  },
+  {
+    "title": "Inter-hostel Event Management System",
+    "description": "A comprehensive platform for scheduling, registering, and managing cultural, technical, and sports events with live scoring, announcements, and feedback collection.",
+    "teamMembers": ["Aisha Khan", "Rohan Mehta", "Shreya Nair"]
+  },
+  {
+    "title": "Mental Wellness and Support Hub",
+    "description": "A peer-support and professional counseling resource platform with emergency hotlines, wellness tips, and confidential mentorship matching.",
+    "teamMembers": ["Sameer Gupta", "Priya Sharma", "Vivek Kumar"]
+  },
+  {
+    "title": "AI-Powered Course Recommendation Engine",
+    "description": "Machine learning system that recommends electives and specializations based on academic performance, interests, and career goals.",
+    "teamMembers": ["Rajeev Singh", "Anmol Kaur", "Siddharth Nair"]
+  },
+  {
+    "title": "Placement Preparation and Alumni Connect",
+    "description": "An interactive platform linking current UGs with alumni mentors, past placement trends, interview resources, and company engagement.",
+    "teamMembers": ["Jaya Reddy", "Karan Malhotra", "Sneha Gupta"]
+  }
+]

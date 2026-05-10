@@ -1,0 +1,19 @@
+[
+  { "category": "Inter IIT Sports", "achievement": "Silver medal in Football tournament", "year": 2024 },
+  { "category": "Inter IIT Sports", "achievement": "Bronze medal in Volleyball championship", "year": 2024 },
+  { "category": "Inter IIT Sports", "achievement": "Gold in Badminton doubles", "year": 2024 },
+  { "category": "Inter IIT Cultural", "achievement": "Top 3 in Drama competition", "year": 2024 },
+  { "category": "Inter IIT Cultural", "achievement": "Finalist in Dance showdown", "year": 2024 },
+  { "category": "Inter IIT Cultural", "achievement": "Winner in Photography exhibition", "year": 2024 },
+  { "category": "Inter IIT Tech Meet", "achievement": "Winner of Smart India Challenge", "year": 2024 },
+  { "category": "Inter IIT Tech Meet", "achievement": "Runner-up in Robotics Challenge", "year": 2024 },
+  { "category": "Inter IIT Tech Meet", "achievement": "Top 5 in AI/ML hackathon", "year": 2024 },
+  { "category": "National Competition", "achievement": "Finalist in IOSD National Design Competition", "year": 2024 },
+  { "category": "Research", "achievement": "Published 3 papers in IEEE conferences", "year": 2024 },
+  { "category": "Entrepreneurship", "achievement": "Won Pre-incubation grant for startup", "year": 2024 },
+  { "category": "Inter IIT Sports", "achievement": "Silver in Badminton team event", "year": 2025 },
+  { "category": "Inter IIT Sports", "achievement": "Bronze in Cricket tournament", "year": 2025 },
+  { "category": "Inter IIT Cultural", "achievement": "Top performer in Dance championship", "year": 2025 },
+  { "category": "Inter IIT Tech Meet", "achievement": "Runner-up in Autonomous Systems Challenge", "year": 2025 },
+  { "category": "Inter IIT Tech Meet", "achievement": "Top 3 in IoT Innovation", "year": 2025 }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "branch": "Computer Science and Engineering",
+    "semester": 1,
+    "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "CS101 - Introduction to Programming", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+  },
+  {
+    "branch": "Computer Science and Engineering",
+    "semester": 2,
+    "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "CS102 - Data Structures", "CS103 - Digital Logic Design", "ME101 - Engineering Mechanics"]
+  },
+  {
+    "branch": "Computer Science and Engineering",
+    "semester": 3,
+    "courses": ["CS201 - Algorithms", "CS202 - Database Systems", "CS203 - Theory of Computation", "MA201 - Discrete Mathematics", "CS204 - Computer Architecture"]
+  },
+  {
+    "branch": "Computer Science and Engineering",
+    "semester": 4,
+    "courses": ["CS301 - Operating Systems", "CS302 - Software Engineering", "CS303 - Computer Networks", "CS304 - Web Technologies", "MA301 - Numerical Methods"]
+  },
+  {
+    "branch": "Electrical Engineering",
+    "semester": 1,
+    "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "EE101 - Basic Electrical Engineering", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+  },
+  {
+    "branch": "Electrical Engineering",
+    "semester": 2,
+    "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "EE102 - Circuit Analysis", "PH102 - Physics II", "ME101 - Engineering Mechanics"]
+  },
+  {
+    "branch": "Electrical Engineering",
+    "semester": 3,
+    "courses": ["EE201 - Electromagnetic Theory", "EE202 - Signals and Systems", "EE203 - Digital Electronics", "EE204 - Power Systems I", "MA201 - Linear Algebra"]
+  },
+  {
+    "branch": "Electrical Engineering",
+    "semester": 4,
+    "courses": ["EE301 - Control Systems", "EE302 - Electrical Machines", "EE303 - Power Electronics", "EE304 - Microprocessors and Microcontrollers", "CS101 - Programming"]
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "semester": 1,
+    "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "ME101 - Engineering Mechanics", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "semester": 2,
+    "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "ME102 - Thermodynamics I", "PH102 - Physics II", "ME103 - Workshop Practice"]
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "semester": 3,
+    "courses": ["ME201 - Fluid Mechanics", "ME202 - Manufacturing Processes", "ME203 - Thermodynamics II", "ME204 - Machine Design I", "MA201 - Numerical Methods"]
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "semester": 4,
+    "courses": ["ME301 - Heat Transfer", "ME302 - Machine Design II", "ME303 - Control Systems", "ME304 - Industrial Engineering", "CS101 - Programming Basics"]
+  },
+  {
+    "branch": "Civil Engineering",
+    "semester": 1,
+    "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "CE101 - Surveying Basics", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+  },
+  {
+    "branch": "Civil Engineering",
+    "semester": 2,
+    "courses": ["MA102 - Mathematics II", "CH101 - Chemistry", "CE102 - Engineering Geology", "PH102 - Physics II", "CE103 - Construction Materials"]
+  },
+  {
+    "branch": "Civil Engineering",
+    "semester": 3,
+    "courses": ["CE201 - Structural Analysis I", "CE202 - Fluid Mechanics", "CE203 - Geotechnical Engineering I", "CE204 - Surveying II", "MA201 - Numerical Methods"]
+  },
+  {
+    "branch": "Civil Engineering",
+    "semester": 4,
+    "courses": ["CE301 - Design of Concrete Structures", "CE302 - Environmental Engineering", "CE303 - Transportation Engineering", "CE304 - Hydrology", "CS101 - Basics of Computing"]
+  },
+  {
+    "branch": "Engineering Physics",
+    "semester": 1,
+    "courses": ["MA101 - Mathematics I", "PH101 - Physics I", "CS101 - Introduction to Programming", "ENG101 - English Communication", "EG101 - Engineering Graphics"]
+  },
+  {
+    "branch": "Engineering Physics",
+    "semester": 2,
+    "courses": ["MA102 - Mathematics II", "PH102 - Physics II", "CH101 - Chemistry", "EE101 - Basic Electrical Engineering", "PH103 - Physics Lab I"]
+  },
+  {
+    "branch": "Engineering Physics",
+    "semester": 3,
+    "courses": ["PH201 - Quantum Mechanics", "PH202 - Solid State Physics", "PH203 - Electromagnetic Theory", "MA201 - Complex Analysis", "PH204 - Advanced Physics Lab"]
+  },
+  {
+    "branch": "Engineering Physics",
+    "semester": 4,
+    "courses": ["PH301 - Nuclear Physics", "PH302 - Optics and Lasers", "PH303 - Materials Science", "EE201 - Digital Electronics", "CS201 - Data Structures"]
+  },
+  {
+    "branch": "Mathematics and Computing",
+    "semester": 1,
+    "courses": ["MA101 - Calculus", "MA102 - Linear Algebra", "CS101 - Programming Fundamentals", "ENG101 - English Communication", "PH101 - Physics I"]
+  },
+  {
+    "branch": "Mathematics and Computing",
+    "semester": 2,
+    "courses": ["MA201 - Real Analysis", "MA202 - Discrete Mathematics", "CS102 - Data Structures", "MA203 - Ordinary Differential Equations", "PH102 - Physics II"]
+  },
+  {
+    "branch": "Mathematics and Computing",
+    "semester": 3,
+    "courses": ["MA301 - Complex Analysis", "CS201 - Algorithms", "MA302 - Abstract Algebra", "CS202 - Database Systems", "MA303 - Probability Theory"]
+  },
+  {
+    "branch": "Mathematics and Computing",
+    "semester": 4,
+    "courses": ["MA401 - Functional Analysis", "CS301 - Theory of Computation", "MA402 - Numerical Methods", "CS302 - Software Engineering", "MA403 - Combinatorics"]
+  }
+]
